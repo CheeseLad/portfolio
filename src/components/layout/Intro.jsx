@@ -23,7 +23,7 @@ const Intro = ({ isProductions = false }) => {
   };
 
   return (
-    <div className="bg-gray-800 text-white py-12 text-center">
+    <header className="bg-gray-800 text-white py-12 text-center">
       <Link to="/">
         <img
           src="jake.webp"
@@ -47,6 +47,8 @@ const Intro = ({ isProductions = false }) => {
         <Link
           to="https://github.com/CheeseLad"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
           className="hover:text-gray-700 transform hover:scale-110 transition duration-300"
           onClick={() =>
             trackClick("Social_Click", {
@@ -63,6 +65,8 @@ const Intro = ({ isProductions = false }) => {
         <Link
           to="https://www.linkedin.com/in/jake-farrell-cs"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn profile"
           className="hover:text-blue-700 transform hover:scale-110 transition duration-300"
           onClick={() =>
             trackClick("Social_Click", {
@@ -79,6 +83,8 @@ const Intro = ({ isProductions = false }) => {
         <Link
           to="https://www.instagram.com/jakefarrell2003"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram profile"
           className="hover:text-pink-500 transform hover:scale-110 transition duration-300"
           onClick={() =>
             trackClick("Social_Click", {
@@ -94,6 +100,7 @@ const Intro = ({ isProductions = false }) => {
         </Link>
         <Link
           to="mailto:jake_farrell@outlook.com"
+          aria-label="Send an email to Jake Farrell"
           className="hover:text-blue-500 transform hover:scale-110 transition duration-300"
           onClick={() =>
             trackClick("Contact_Click", { method: "Email", location: "Intro" })
@@ -106,6 +113,7 @@ const Intro = ({ isProductions = false }) => {
         </Link>
       </div>
 
+      <nav aria-label="Primary links">
       <div className="flex flex-col md:flex-row justify-center items-center">
         <Link
           to="https://home.jakefarrell.ie"
@@ -198,7 +206,8 @@ const Intro = ({ isProductions = false }) => {
           Photography
         </Link>
       </div>
-    </div>
+      </nav>
+    </header>
   );
 };
 

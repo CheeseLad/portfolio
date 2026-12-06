@@ -2,8 +2,8 @@ import awardsData from '../../data/awards.json';
 
 const Awards = () => {
   return (
-    <div className="container mx-auto mt-10">
-      <h2 className="text-3xl font-bold text-center mb-10">Awards</h2>
+    <section aria-labelledby="awards-heading" className="container mx-auto mt-10">
+      <h2 id="awards-heading" className="text-3xl font-bold text-center mb-10">Awards</h2>
 
       <div className="grid mx-4 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {awardsData.map((award, index) => (
@@ -15,7 +15,7 @@ const Awards = () => {
                 <img
                   key={i}
                   src={imgUrl}
-                  alt={`Award image ${i + 1}`}
+                  alt={award.images.length > 1 ? `${award.title} - photo ${i + 1}` : award.title}
                   className="w-full h-64 object-cover rounded-xl"
                 />
               ))}
@@ -65,7 +65,7 @@ const Awards = () => {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 

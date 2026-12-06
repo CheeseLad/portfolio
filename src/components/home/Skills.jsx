@@ -2,8 +2,8 @@ import skillsData from '../../data/skills.json'
 
 const Skills = () => {
     return (
-      <div className="container mx-auto py-8">
-        <h2 className="text-3xl font-bold mb-10 text-center">Skills</h2>
+      <section aria-labelledby="skills-heading" className="container mx-auto py-8">
+        <h2 id="skills-heading" className="text-3xl font-bold mb-10 text-center">Skills</h2>
         <div className="grid mx-4 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {skillsData.map((skill, index) => (
             <div
@@ -15,7 +15,7 @@ const Skills = () => {
             </div>
           ))}
         </div>
-      </div>
+      </section>
     );
   };
 

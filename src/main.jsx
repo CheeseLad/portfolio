@@ -25,13 +25,13 @@ ReactDOM.createRoot(root).render(
         element={
           <div>
             <Intro isProductions={false} />
-            <div className="bg-gray-300">
+            <main className="bg-gray-300">
               <Projects />
               <Experience />
               <Awards />
               <Skills />
               <Contact />
-            </div>
+            </main>
             <Footer />
           </div>
         }
@@ -41,10 +41,10 @@ ReactDOM.createRoot(root).render(
         element={
           <div>
             <Intro isProductions={true} />
-            <div className="bg-gray-300">
+            <main className="bg-gray-300">
               <Productions />
               <Contact />
-            </div>
+            </main>
             <Footer />
           </div>
         }
@@ -99,9 +99,9 @@ ReactDOM.createRoot(root).render(
         element={
           <div>
             <Intro />
-            <div className="bg-gray-300">
+            <main className="bg-gray-300">
               <Error />
-            </div>
+            </main>
             <Footer />
           </div>
         }

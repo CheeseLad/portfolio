@@ -5,8 +5,8 @@
 
 const Contact = () => {
   return (
-    <div className="container mx-auto py-8">
-      <h2 className="text-3xl font-bold mb-4 text-center">Contact</h2>
+    <section aria-labelledby="contact-heading" className="container mx-auto py-8">
+      <h2 id="contact-heading" className="text-3xl font-bold mb-4 text-center">Contact</h2>
       
       <div className="grid md:grid-cols-1 gap-8 max-w-2xl mx-auto">
         {/* Contact Info */}
@@ -49,7 +49,7 @@ const Contact = () => {
           </form>
         </div>
       </div>
-  </div>
+  </section>
   );
 };
 

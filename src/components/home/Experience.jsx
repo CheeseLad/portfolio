@@ -3,8 +3,8 @@ import { Link } from 'react-router';
 
 const Experience = () => {
   return (
-    <div className="container mx-auto">
-      <h2 className="text-3xl font-bold text-center mb-10">Experience</h2>
+    <section aria-labelledby="experience-heading" className="container mx-auto">
+      <h2 id="experience-heading" className="text-3xl font-bold text-center mb-10">Experience</h2>
       <div className="grid mx-4 lg:grid-cols-2 gap-8">
         {experienceData.map((experience, index) => (
           <div
@@ -35,7 +35,7 @@ const Experience = () => {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 

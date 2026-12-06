@@ -1,0 +1,30 @@
+# Jake Farrell
+
+> Personal portfolio website of Jake Farrell — Software Development Engineer at Workday, Dublin City University (DCU) Computer Science graduate, and hobbyist livestream production engineer.
+
+## Main Pages
+
+- [Home / Portfolio](https://jakefarrell.ie/): Overview of featured software projects, work and society experience, awards, technical skills, and contact form.
+- [Livestream Productions](https://jakefarrell.ie/productions): Technical setup diagrams and live production event portfolio from DCU Media Production Society broadcasts and university graduations.
+- [Résumé / CV (PDF)](https://jakefarrell.ie/Jake_Farrell_CV.pdf): Downloadable curriculum vitae.
+
+## External Resources
+
+- [Servers & Project Documentation](https://docs.jakefarrell.ie): Documentation for home server, VPS infrastructure, and Docker services.
+- [Home Server Dashboard](https://home.jakefarrell.ie): Self-hosted homelab dashboard.
+- [Photography Portfolio](https://dcufotosoc.ie/portfolios/jake-farrell): Photography portfolio hosted on DCU Fotosoc.
+
+## Featured Projects
+
+- [Better File Search](https://betterfilesearch.jakefarrell.ie): Fourth-year desktop application combining keyword and semantic local file search (TypeScript, Electron, Python, Flask, PostgreSQL).
+- [CollegeGuide](https://collegeguide.jakefarrell.ie): Student companion platform with module community boards and chatbot assistance (React, Tailwind CSS, Django, Celery, Redis, Docker).
+- [DCU Fotosoc Website](https://dcufotosoc.ie): Full-stack society website and member photography portfolio builder (React, Firebase, Tailwind CSS).
+- [DCU Media Production Society Website](https://dcumps.jakefarrell.ie): Custom Django society website with automated DCUfm data and event listings.
+- [Clubs & Societies API](https://clubsandsocs.jakefarrell.ie): Flask REST API for querying university club and society event data.
+- [The College View App](https://tcvapp.jakefarrell.ie): Flutter iOS & Android app for DCU's independent student newspaper.
+
+## Contact & Profiles
+
+- [GitHub](https://github.com/CheeseLad): Open-source repositories and project source code.
+- [LinkedIn](https://www.linkedin.com/in/jake-farrell-cs): Professional profile and work history.
+- [Email](mailto:jake_farrell@outlook.com): Direct contact email.

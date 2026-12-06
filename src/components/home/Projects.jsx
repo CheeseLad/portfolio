@@ -40,8 +40,8 @@ const Projects = () => {
   const projectsRows = chunkArray(filteredProjects, 3);
 
   return (
-    <div className="container mx-auto pb-12 pt-6">
-      <h2 className="text-3xl font-bold text-center mb-2">Projects</h2>
+    <section aria-labelledby="projects-heading" className="container mx-auto pb-12 pt-6">
+      <h2 id="projects-heading" className="text-3xl font-bold text-center mb-2">Projects</h2>
 
       <div className="flex justify-center flex-wrap mb-6">
         {FILTER_OPTIONS.map((filter) => {
@@ -54,6 +54,7 @@ const Projects = () => {
             <button
               key={filter.id}
               type="button"
+              aria-pressed={isActive}
               onClick={() => {
                 setActiveFilter(filter.id);
                 trackClick("Filter_Click", {
@@ -115,6 +116,7 @@ const Projects = () => {
                           to={project.codeLink}
                           target="_blank"
                           rel="noopener noreferrer"
+                          aria-label={`View ${project.title} source code on GitHub`}
                         className="bg-gray-500 hover:bg-gray-600 text-white px-4 py-2 rounded-md transition duration-300"
                       >
                         <FontAwesomeIcon icon={faGithub} />
@@ -128,7 +130,7 @@ const Projects = () => {
           ))}
         </div>
       ))}
-    </div>
+    </section>
   );
 };
 

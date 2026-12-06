@@ -32,7 +32,7 @@ const projectsRows = chunkArray(ProductionData, 2);
 
 const technicalDiagramsRows = chunkArray(TechnicalDiagramData, 3);
 
-const Carousel = ({ images }) => {
+const Carousel = ({ images, title }) => {
   const [thumbsSwiper, setThumbsSwiper] = useState(null);
   const [autoplayEnabled, setAutoplayEnabled] = useState(true);
 
@@ -60,7 +60,7 @@ const Carousel = ({ images }) => {
             ) : (
               <img
                 src={img}
-                alt={`slide-${i}`}
+                alt={`${title} photo ${i + 1}`}
                 className="w-full h-[75vh] object-cover rounded-lg mb-4 cursor-grab"
               />
             )}
@@ -93,7 +93,7 @@ const Carousel = ({ images }) => {
             ) : (
               <img
                 src={img}
-                alt={`thumb-${i}`}
+                alt={`${title} thumbnail ${i + 1}`}
                 className="h-20 w-full object-cover rounded-lg cursor-pointer"
               />
             )}
@@ -106,6 +106,7 @@ const Carousel = ({ images }) => {
 
 Carousel.propTypes = {
   images: PropTypes.arrayOf(PropTypes.string).isRequired,
+  title: PropTypes.string.isRequired,
 };
 
 const Productions = () => {
@@ -188,7 +189,7 @@ const Productions = () => {
                     <h3 className="text-xl font-bold">{project.title}</h3>
                   </div>
 
-                  <Carousel images={images} />
+                  <Carousel images={images} title={project.title} />
 
                   <div className="p-4">
                     <p
